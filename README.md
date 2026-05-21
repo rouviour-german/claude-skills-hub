@@ -140,6 +140,10 @@ To strictly protect user safety and maintain boundaries:
 
 ---
 
+---
+
+---
+
 ## Author & Contact
 
 - **GitHub:** [@rouviour-german](https://github.com/rouviour-german)
